@@ -1,11 +1,10 @@
+[English](https://github.com/baoc-connect/.github/blob/main/profile/README.md) | **Español**
 
 # BAOC-Connect
 
 ### Conectando conocimiento, investigación y educación
 
 **Investigación · Desarrollo tecnológico · Innovación docente · Ciencia abierta**
-
-[English](https://github.com/baoc-connect/.github/blob/main/profile/README.md) | **Español**
 
 ## Sobre BAOC-Connect
 
